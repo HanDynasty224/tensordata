@@ -1,0 +1,47 @@
+mat_to_npy.py:
+python mat_to_npy.py your.mat --overwrite --verbose
+
+npy_to_f32.py:
+python npy_to_f32.py input.npy --out input_f32.npy --overwrite --verbose
+
+python npy_to_f32.py ./npy_dir --out ./npy_dir_f32 --overwrite
+
+
+后边是老版本的了不知道能不能用，用上边的指令就好了
+
+
+# 基本转换
+python mat_to_npy.py data.mat
+
+# 指定输出目录
+python mat_to_npy.py data.mat ./output
+
+# 覆盖已存在文件
+python mat_to_npy.py data.mat -o
+
+# 显示详细信息
+python mat_to_npy.py data.mat --verbose
+
+
+# 只转换特定变量
+python mat_to_npy.py data.mat -v tensor_data metadata
+
+# 转换到指定目录并显示详细信息
+python mat_to_npy.py data.mat ./output -v tensor_data --verbose
+
+
+# 转换目录中的所有MAT文件
+python mat_to_npy.py ./mat_files -b
+
+# 批量转换并覆盖已存在文件
+python mat_to_npy.py ./mat_files -b -o
+
+# 批量转换并显示详细信息
+python mat_to_npy.py ./mat_files -b --verbose
+
+
+# 为每个变量创建单独文件夹
+python mat_to_npy.py data.mat --separate-folders
+
+# 组合使用多个选项
+python mat_to_npy.py data.mat ./output -v tensor1 tensor2 -o --verbose --separate-folders
