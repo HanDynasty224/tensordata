@@ -6,6 +6,17 @@ python npy_to_f32.py input.npy --out input_f32.npy --overwrite --verbose
 
 python npy_to_f32.py ./npy_dir --out ./npy_dir_f32 --overwrite
 
+extract_od_3d.py:
+python .\extract_od_3d.py --input .\lanl2.tns.gz --output .\lanl23d.tns.gz
+
+tns_to_npy.py:
+python .\tns_to_npy.py --input .\lanl23d.tns.gz --output .\lanl23d.npy --mode dense
+
+inspect_npy.py:
+python .\inspect_npy.py --input .\lanl23d.npy
+
+每次需要运行npy_to_tns.py需要在shell运行这个命令行将python库scipy导到环境里面
+export PYTHONPATH=/data/project/lianghan/python_libs:$PYTHONPATH
 
 后边是老版本的了不知道能不能用，用上边的指令就好了
 

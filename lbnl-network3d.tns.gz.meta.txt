@@ -1,0 +1,13 @@
+3D tensor extraction summary
+===========================
+Aggregation rule: Y(s,d,t) = sum_{p,b} X(t,s,d,p,b)
+Output order: sdt
+Input rows: 1698825
+Output nnz: 22943
+Unique source nodes: 4198
+Unique destination nodes: 1631
+Unique time bins: 1605
+Max source index: 4198
+Max destination index: 1631
+Max time index: 1605
+Index base is preserved from the input file.
